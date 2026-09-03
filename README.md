@@ -2,7 +2,7 @@
 # 💫 About Me:
 🎓 Information Technology Specializing in Animation and Game Development at FEU: Institute of Technology<br>🌱 Aspiring Game Developer
 
-📝 Hi there! I'm Sean Paul Nieves, a 3rd-Year Student trying to learn and explore as much as I can in the world of tech. I’m open to new challenges, eager to pick up new skills, and still figuring out where I’ll specialize — but for now, I’m enjoying the journey of experimenting, building, and learning every step of the way.
+📝 Hi there! I'm Sean Paul Nieves, a 4th-Year Student trying to learn and explore as much as I can in the world of tech. I’m open to new challenges, eager to pick up new skills, and still figuring out where I’ll specialize — but for now, I’m enjoying the journey of experimenting, building, and learning every step of the way.
 
 
 ## 🌐 Socials:
